@@ -1,0 +1,12 @@
+# Countries the APIs can't describe. Every factor that would need missing data gets a neutral
+# score (config.NEUTRAL) and a visible "no data" flag instead of crashing or guessing.
+Taiwan:
+  code: TW
+  currency: TWD          # Frankfurter has no TWD -> neutral FX note
+  languages: [Chinese]
+  no_data: [price_level, homicide, holidays]   # World Bank and Nager.Date don't cover Taiwan
+Other:
+  code: null             # ISEP, SAF, GE3: multi-country programmes, no single destination country
+  currency: null
+  languages: [English]
+  no_data: [price_level, homicide, holidays]

@@ -1,0 +1,14 @@
+# FAKE example profile (no real student data). Humanities student who wants a big city and travel.
+name: Culture seeker
+gpa_4_3: 3.6
+gpa_percentile: 70
+toefl_total: 96
+track: English
+student_type: Undergraduate
+college_group: humanities_social
+monthly_budget_krw: 2200000
+major: Comparative Literature
+interest_keywords: [migration, museum, cultural heritage]
+semester: Fall
+preferences: {ideal_temp_c: 20, city_size: big, languages_ok: [English, French, Spanish], safety_importance: 2, travel_appetite: 5}
+pillar_weights: {budget: 20, academics: 25, lifestyle: 55}

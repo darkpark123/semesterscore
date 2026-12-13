@@ -1,0 +1,194 @@
+{
+  "__init__.py": {
+    "mtime": 1797167731.688326,
+    "seen": 1797169611.928895,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "apis/__init__.py": {
+    "mtime": 1797167731.6884396,
+    "seen": 1797169611.9289038,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "apis/climate.py": {
+    "mtime": 1797167731.711407,
+    "seen": 1797169611.928909,
+    "ast_hash": "85a68aeb3652be904f542fae3177d322",
+    "semantic_hash": "85a68aeb3652be904f542fae3177d322"
+  },
+  "apis/countries.py": {
+    "mtime": 1797167731.6973562,
+    "seen": 1797169611.928912,
+    "ast_hash": "37265cc6dcbf27056b850a665959925c",
+    "semantic_hash": "37265cc6dcbf27056b850a665959925c"
+  },
+  "apis/fx.py": {
+    "mtime": 1797167731.7042716,
+    "seen": 1797169611.928915,
+    "ast_hash": "2aeb384e72824f04f08e06adca0e1d7d",
+    "semantic_hash": "2aeb384e72824f04f08e06adca0e1d7d"
+  },
+  "apis/geocode.py": {
+    "mtime": 1797167731.718024,
+    "seen": 1797169611.9289181,
+    "ast_hash": "aa3208cb31a9beffc08f024e60e8fe82",
+    "semantic_hash": "aa3208cb31a9beffc08f024e60e8fe82"
+  },
+  "apis/holidays.py": {
+    "mtime": 1797167731.707862,
+    "seen": 1797169611.9289222,
+    "ast_hash": "af0b3b711cc06a31da3fe9d32fb94408",
+    "semantic_hash": "af0b3b711cc06a31da3fe9d32fb94408"
+  },
+  "apis/openalex.py": {
+    "mtime": 1797169561.3241045,
+    "seen": 1797169611.928925,
+    "ast_hash": "5c2ba70a45a2e1afaa2776314ef326d3",
+    "semantic_hash": "5c2ba70a45a2e1afaa2776314ef326d3"
+  },
+  "apis/quakes.py": {
+    "mtime": 1797167731.7146728,
+    "seen": 1797169611.928928,
+    "ast_hash": "db6aef098bf412a7fddbad7d0371aaa4",
+    "semantic_hash": "db6aef098bf412a7fddbad7d0371aaa4"
+  },
+  "apis/ror.py": {
+    "mtime": 1797168579.4098434,
+    "seen": 1797169611.928931,
+    "ast_hash": "e11cc3a09606ca566d70f286ba44f7cf",
+    "semantic_hash": "e11cc3a09606ca566d70f286ba44f7cf"
+  },
+  "apis/wikidata.py": {
+    "mtime": 1797169446.4532144,
+    "seen": 1797169611.9289339,
+    "ast_hash": "cd91e0be0acee7c920517ccf9979a7dc",
+    "semantic_hash": "cd91e0be0acee7c920517ccf9979a7dc"
+  },
+  "apis/wikipedia.py": {
+    "mtime": 1797167731.721518,
+    "seen": 1797169611.928938,
+    "ast_hash": "b7d687b700fa9f218de72710fdef4520",
+    "semantic_hash": "b7d687b700fa9f218de72710fdef4520"
+  },
+  "apis/worldbank.py": {
+    "mtime": 1797167731.7007551,
+    "seen": 1797169611.928941,
+    "ast_hash": "dffea646cbf81b430ef0d6892b1210c1",
+    "semantic_hash": "dffea646cbf81b430ef0d6892b1210c1"
+  },
+  "apis/yonsei.py": {
+    "mtime": 1797167731.6934757,
+    "seen": 1797169611.928944,
+    "ast_hash": "c3438d92906af51d5f9253fe014923d7",
+    "semantic_hash": "c3438d92906af51d5f9253fe014923d7"
+  },
+  "cli.py": {
+    "mtime": 1797168221.4319606,
+    "seen": 1797169611.928947,
+    "ast_hash": "1003603c07f0a76c9914df04c0fede8d",
+    "semantic_hash": "1003603c07f0a76c9914df04c0fede8d"
+  },
+  "config.py": {
+    "mtime": 1797169495.2091985,
+    "seen": 1797169611.92895,
+    "ast_hash": "48bf3f449aaf4ca8a41fe3f048440479",
+    "semantic_hash": "48bf3f449aaf4ca8a41fe3f048440479"
+  },
+  "data/__init__.py": {
+    "mtime": 1797167731.6885295,
+    "seen": 1797169611.9289532,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "data/overrides.py": {
+    "mtime": 1797167852.2545226,
+    "seen": 1797169611.928957,
+    "ast_hash": "3e7e46a224fceb1a6ecb0affbda8b568",
+    "semantic_hash": "3e7e46a224fceb1a6ecb0affbda8b568"
+  },
+  "data/partners.py": {
+    "mtime": 1797167852.2385468,
+    "seen": 1797169611.92896,
+    "ast_hash": "4d8ff704352c4b82671ab45b8348ad42",
+    "semantic_hash": "4d8ff704352c4b82671ab45b8348ad42"
+  },
+  "fetch.py": {
+    "mtime": 1797169561.3251574,
+    "seen": 1797169611.9289632,
+    "ast_hash": "6acf4e518245be009a7bdf6722d096e4",
+    "semantic_hash": "6acf4e518245be009a7bdf6722d096e4"
+  },
+  "http.py": {
+    "mtime": 1797169561.328589,
+    "seen": 1797169611.9289658,
+    "ast_hash": "8f658034b16a285639f0c10daf4f12f4",
+    "semantic_hash": "8f658034b16a285639f0c10daf4f12f4"
+  },
+  "profile/__init__.py": {
+    "mtime": 1797168090.144422,
+    "seen": 1797169611.928969,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "profile/schema.py": {
+    "mtime": 1797168089.9491708,
+    "seen": 1797169611.928973,
+    "ast_hash": "aca977fff9be83f9de4234d69e5fc615",
+    "semantic_hash": "aca977fff9be83f9de4234d69e5fc615"
+  },
+  "scoring/__init__.py": {
+    "mtime": 1797167731.688701,
+    "seen": 1797169611.9289758,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "scoring/academics.py": {
+    "mtime": 1797169561.3267403,
+    "seen": 1797169611.928979,
+    "ast_hash": "5d6e1aedc2ead9f50e69a079c47ab66a",
+    "semantic_hash": "5d6e1aedc2ead9f50e69a079c47ab66a"
+  },
+  "scoring/budget.py": {
+    "mtime": 1797168090.169596,
+    "seen": 1797169611.928982,
+    "ast_hash": "3ce1084f00559e5b235f0c1aaa1203f4",
+    "semantic_hash": "3ce1084f00559e5b235f0c1aaa1203f4"
+  },
+  "scoring/common.py": {
+    "mtime": 1797168090.159105,
+    "seen": 1797169611.928985,
+    "ast_hash": "62512c727629401a92b2a3ec842c8c6b",
+    "semantic_hash": "62512c727629401a92b2a3ec842c8c6b"
+  },
+  "scoring/eligibility.py": {
+    "mtime": 1797168090.162642,
+    "seen": 1797169611.928989,
+    "ast_hash": "4663d0e22de632376acdc84b67f28f6f",
+    "semantic_hash": "4663d0e22de632376acdc84b67f28f6f"
+  },
+  "scoring/engine.py": {
+    "mtime": 1797169561.3259506,
+    "seen": 1797169611.928992,
+    "ast_hash": "b1383a1e703ad1b19148420ad37b3c92",
+    "semantic_hash": "b1383a1e703ad1b19148420ad37b3c92"
+  },
+  "scoring/lifestyle.py": {
+    "mtime": 1797168174.9398484,
+    "seen": 1797169611.9289951,
+    "ast_hash": "7e4f76f9ad54949a9f10edbaa33be9d9",
+    "semantic_hash": "7e4f76f9ad54949a9f10edbaa33be9d9"
+  },
+  "scoring/placement.py": {
+    "mtime": 1797168090.166019,
+    "seen": 1797169611.928998,
+    "ast_hash": "325c45bd0015ba795db7e0f1012b2da7",
+    "semantic_hash": "325c45bd0015ba795db7e0f1012b2da7"
+  },
+  "ui/app.py": {
+    "mtime": 1797169495.2104142,
+    "seen": 1797169611.9290009,
+    "ast_hash": "02d8c795106d2009074a3717ed811891",
+    "semantic_hash": "02d8c795106d2009074a3717ed811891"
+  }
+}

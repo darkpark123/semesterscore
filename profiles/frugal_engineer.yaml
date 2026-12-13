@@ -1,0 +1,15 @@
+# FAKE example profile (no real student data). Tight budget, research-driven engineer.
+name: Frugal engineer
+gpa_4_3: 3.9
+gpa_percentile: 88
+toefl_total: 102
+track: English
+student_type: Undergraduate
+college_group: science_engineering_other
+monthly_budget_krw: 1500000
+major: Biomedical Engineering
+interest_keywords: [tissue engineering, biosensor, biomaterials]
+semester: Spring
+preferences: {ideal_temp_c: 18, city_size: medium, languages_ok: [English], safety_importance: 3, travel_appetite: 2}
+pillar_weights: {budget: 45, academics: 40, lifestyle: 15}
+exclude_over_budget: false

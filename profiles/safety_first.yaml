@@ -1,0 +1,15 @@
+# FAKE example profile (no real student data). Safety and calm matter most.
+name: Safety first
+gpa_4_3: 3.3
+gpa_percentile: 55
+toefl_total: 88
+track: English
+student_type: Undergraduate
+college_group: humanities_social
+monthly_budget_krw: 1800000
+major: Business Administration
+interest_keywords: [supply chain, marketing]
+semester: Spring
+preferences: {ideal_temp_c: 17, city_size: small, languages_ok: [English], safety_importance: 5, travel_appetite: 2}
+pillar_weights: {budget: 30, academics: 20, lifestyle: 50}
+require_language_match: true

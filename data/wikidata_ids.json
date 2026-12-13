@@ -1,0 +1,1332 @@
+{
+ "aalborg-university": {
+  "qid": "Q601956",
+  "ror": "04m5j1k67",
+  "via": "ror"
+ },
+ "aalto-university-school-of-business": {
+  "qid": "Q300980",
+  "ror": "020hwjq30",
+  "via": "ror"
+ },
+ "aalto-university-school-of-science-and-engineering": {
+  "qid": "Q300980",
+  "ror": "020hwjq30",
+  "via": "ror"
+ },
+ "aarhus-university": {
+  "qid": "Q924265",
+  "ror": "01aj84f44",
+  "via": "ror"
+ },
+ "adelaide-university": {
+  "qid": "Q123125135",
+  "ror": "028g18b61",
+  "via": "ror"
+ },
+ "akita-international-university": {
+  "qid": "Q419339",
+  "ror": "05qz4zw08",
+  "via": "ror"
+ },
+ "american-university": {
+  "qid": "Q168000",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "amherst-college": {
+  "qid": "Q49165",
+  "ror": "028vqfs63",
+  "via": "ror"
+ },
+ "aoyama-gakuin-university": {
+  "qid": "Q616359",
+  "ror": "002rw7y37",
+  "via": "ror"
+ },
+ "arizona-state-university": {
+  "qid": "Q670897",
+  "ror": "03efmqc40",
+  "via": "ror"
+ },
+ "autonomous-university-of-barcelona": {
+  "qid": "Q43452",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "baylor-university": {
+  "qid": "Q812573",
+  "ror": "005781934",
+  "via": "ror"
+ },
+ "beijing-normal-university": {
+  "qid": "Q1604022",
+  "ror": "022k4wk35",
+  "via": "ror"
+ },
+ "bernard-m-baruch-college-cuny": {
+  "qid": "Q809633",
+  "ror": "023qavy03",
+  "via": "ror"
+ },
+ "bishop-s-university": {
+  "qid": "Q3551383",
+  "ror": "051prj435",
+  "via": "ror"
+ },
+ "bocconi-university": {
+  "qid": "Q959524",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "bond-university": {
+  "qid": "Q892188",
+  "ror": "006jxzx88",
+  "via": "ror"
+ },
+ "braunschweig-university-of-technology": {
+  "qid": "Q734324",
+  "ror": "010nsgg66",
+  "via": "ror"
+ },
+ "brock-university": {
+  "qid": "Q923624",
+  "ror": "056am2717",
+  "via": "ror"
+ },
+ "ca-foscari-university-of-venice": {
+  "qid": "Q1546906",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "case-western-reserve-university": {
+  "qid": "Q1047060",
+  "ror": "051fd9666",
+  "via": "ror"
+ },
+ "cetys-universidad": {
+  "qid": "Q5062906",
+  "ror": "04gvszq17",
+  "via": "ror"
+ },
+ "chalmers-university-of-technology": {
+  "qid": "Q836805",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "chuo-university": {
+  "qid": "Q1091287",
+  "ror": "03qvqb743",
+  "via": "ror"
+ },
+ "city-university-of-hong-kong": {
+  "qid": "Q787360",
+  "ror": "03q8dnn23",
+  "via": "ror"
+ },
+ "colgate-university": {
+  "qid": "Q1191335",
+  "ror": "05d23ve83",
+  "via": "ror"
+ },
+ "cornell-university": {
+  "qid": "Q49115",
+  "ror": "05bnh6r87",
+  "via": "ror"
+ },
+ "curtin-university": {
+  "qid": "Q1145497",
+  "ror": "02n415q13",
+  "via": "ror"
+ },
+ "deakin-university": {
+  "qid": "Q1180978",
+  "ror": "02czsnj07",
+  "via": "ror"
+ },
+ "doshisha-university": {
+  "qid": "Q921088",
+  "ror": "01fxdkm29",
+  "via": "ror"
+ },
+ "durham-university": {
+  "qid": "Q458393",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "ebs-university-for-business-and-law": {
+  "qid": "Q316272",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "emory-university": {
+  "qid": "Q621043",
+  "ror": "03czfpz43",
+  "via": "ror"
+ },
+ "emory-university-goizueta-business-school": {
+  "qid": "Q621043",
+  "ror": "03czfpz43",
+  "via": "ror"
+ },
+ "erasmus-university-rotterdam-erasmus-school-of-economics": {
+  "qid": "Q633529",
+  "ror": "057w15z03",
+  "via": "ror"
+ },
+ "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication": {
+  "qid": "Q633529",
+  "ror": "057w15z03",
+  "via": "ror"
+ },
+ "erasmus-university-rotterdam-rotterdam-school-of-management": {
+  "qid": "Q633529",
+  "ror": "057w15z03",
+  "via": "ror"
+ },
+ "esce-ecole-superieure-du-commerce-exterieur": {
+  "qid": "Q3578512",
+  "ror": "04nh80821",
+  "via": "ror"
+ },
+ "far-eastern-federal-university": {
+  "qid": "Q702303",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "free-university-of-berlin": {
+  "qid": "Q153006",
+  "ror": "046ak2485",
+  "via": "ror"
+ },
+ "fudan-university": {
+  "qid": "Q495015",
+  "ror": "013q1eq08",
+  "via": "ror"
+ },
+ "ge3": null,
+ "george-mason-university": {
+  "qid": "Q1411222",
+  "ror": "02jqj7156",
+  "via": "ror"
+ },
+ "george-washington-university": {
+  "qid": "Q432637",
+  "ror": "00y4zzh67",
+  "via": "ror"
+ },
+ "georgia-institute-of-technology": {
+  "qid": "Q864855",
+  "ror": "01zkghx44",
+  "via": "ror"
+ },
+ "ghent-university": {
+  "qid": "Q1137665",
+  "ror": "00cv9y106",
+  "via": "ror"
+ },
+ "griffith-university": {
+  "qid": "Q1202292",
+  "ror": "02sc3r913",
+  "via": "ror"
+ },
+ "heidelberg-university": {
+  "qid": "Q151510",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "hobart-and-william-smith-colleges": {
+  "qid": "Q4119316",
+  "ror": "004majf41",
+  "via": "ror"
+ },
+ "hosei-university": {
+  "qid": "Q1323040",
+  "ror": "00bx6dj65",
+  "via": "ror"
+ },
+ "humboldt-university-of-berlin": {
+  "qid": "Q152087",
+  "ror": "01hcx6992",
+  "via": "ror"
+ },
+ "huron-university-college": {
+  "qid": "Q5946948",
+  "ror": "00k98kg81",
+  "via": "ror"
+ },
+ "ie-university": {
+  "qid": "Q283501",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "inholland-university-faculty-of-business-finance-law": {
+  "qid": "Q38881",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "inholland-university-faculty-of-engineering-design-and-computing-edc": {
+  "qid": "Q38881",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "institut-d-etudes-politiques-de-paris": {
+  "qid": "Q859363",
+  "ror": "05fe7ax82",
+  "via": "ror"
+ },
+ "institut-national-des-sciences-appliquees-de-lyon": {
+  "qid": "Q1633859",
+  "ror": "050jn9y42",
+  "via": "ror"
+ },
+ "international-student-exchange-program-isep-us-and-multi": null,
+ "international-university-of-japan": {
+  "qid": "Q609375",
+  "ror": "010996a78",
+  "via": "ror"
+ },
+ "isc-paris-school-of-management": {
+  "qid": "Q1665124",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "kadir-has-university": {
+  "qid": "Q3242620",
+  "ror": "03zzckc47",
+  "via": "ror"
+ },
+ "katholieke-universiteit-leuven": {
+  "qid": "Q833670",
+  "ror": "05f950310",
+  "via": "ror"
+ },
+ "kaunas-university-of-technology": {
+  "qid": "Q625158",
+  "ror": "01me6gb93",
+  "via": "ror"
+ },
+ "keio-university": {
+  "qid": "Q815432",
+  "ror": "02kn6nx58",
+  "via": "ror"
+ },
+ "king-s-college-london": {
+  "qid": "Q245247",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "kingston-university": {
+  "qid": "Q2503809",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "koc-university": {
+  "qid": "Q1193155",
+  "ror": "00jzwgz36",
+  "via": "ror"
+ },
+ "kristianstad-university": {
+  "qid": "Q502824",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "kwansei-gakuin-university": {
+  "qid": "Q1036470",
+  "ror": "02qf2tx24",
+  "via": "ror"
+ },
+ "kyoto-university": {
+  "qid": "Q336264",
+  "ror": "02kpeqv85",
+  "via": "ror"
+ },
+ "kyushu-university": {
+  "qid": "Q1188786",
+  "ror": "00p4k0j84",
+  "via": "ror"
+ },
+ "la-trobe-university": {
+  "qid": "Q1478723",
+  "ror": "01rxfrp27",
+  "via": "ror"
+ },
+ "leibniz-university-of-hannover": {
+  "qid": "Q678982",
+  "ror": "0304hq317",
+  "via": "ror"
+ },
+ "leiden-university": {
+  "qid": "Q156598",
+  "ror": "027bh9e22",
+  "via": "ror"
+ },
+ "linfield-university": {
+  "qid": "Q6553672",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "linnaeus-university": {
+  "qid": "Q1751928",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "london-school-of-economics-and-political-science-lse": {
+  "qid": "Q174570",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "louvain-school-of-management": {
+  "qid": "Q3264056",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "ludwig-maximilians-university-munich": {
+  "qid": "Q55044",
+  "ror": "05591te55",
+  "via": "ror"
+ },
+ "luiss-university": {
+  "qid": "Q1122851",
+  "ror": "01q8b6q23",
+  "via": "ror"
+ },
+ "maastricht-university-faculty-of-arts-social-sciences": {
+  "qid": "Q1137652",
+  "ror": "02jz4aj89",
+  "via": "ror"
+ },
+ "maastricht-university-school-of-business-economics": {
+  "qid": "Q1137652",
+  "ror": "02jz4aj89",
+  "via": "ror"
+ },
+ "mcgill-university-all-other-faculties": {
+  "qid": "Q201492",
+  "ror": "01pxwe438",
+  "via": "ror"
+ },
+ "mcgill-university-faculty-of-management": {
+  "qid": "Q201492",
+  "ror": "01pxwe438",
+  "via": "ror"
+ },
+ "meiji-gakuin-university": {
+  "qid": "Q1539129",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "mejiro-university": {
+  "qid": "Q8191728",
+  "ror": "047wxqn68",
+  "via": "ror"
+ },
+ "mercer-university": {
+  "qid": "Q1798612",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "michigan-state-university": {
+  "qid": "Q270222",
+  "ror": "05hs6h993",
+  "via": "ror"
+ },
+ "monash-university": {
+  "qid": "Q598841",
+  "ror": "02bfwt286",
+  "via": "ror"
+ },
+ "montana-state-university": {
+  "qid": "Q1861687",
+  "ror": "02w0trx84",
+  "via": "ror"
+ },
+ "moscow-state-university": {
+  "qid": "Q13164",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "nagoya-university": {
+  "qid": "Q1191132",
+  "ror": "04chrp450",
+  "via": "ror"
+ },
+ "nanjing-university": {
+  "qid": "Q683580",
+  "ror": "01rxvg760",
+  "via": "ror"
+ },
+ "nanyang-technological-university": {
+  "qid": "Q721064",
+  "ror": "02e7b5302",
+  "via": "ror"
+ },
+ "nanzan-university": {
+  "qid": "Q1123198",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "national-cheng-kung-university": {
+  "qid": "Q706708",
+  "ror": "01b8kcc49",
+  "via": "ror"
+ },
+ "national-chengchi-university": {
+  "qid": "Q712849",
+  "ror": "03rqk8h36",
+  "via": "ror"
+ },
+ "national-sun-yat-sen-university": {
+  "qid": "Q32751",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "national-taiwan-normal-university": {
+  "qid": "Q706712",
+  "ror": "059dkdx38",
+  "via": "ror"
+ },
+ "national-taiwan-university": {
+  "qid": "Q32746",
+  "ror": "05bqach95",
+  "via": "ror"
+ },
+ "national-tsing-hua-university": {
+  "qid": "Q43406",
+  "ror": "00zdnkx70",
+  "via": "ror"
+ },
+ "national-university-of-singapore": {
+  "qid": "Q738236",
+  "ror": "01tgyzw49",
+  "via": "ror"
+ },
+ "new-york-university": {
+  "qid": "Q49210",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "new-york-university-stern-school-of-business": {
+  "qid": "Q49210",
+  "ror": "0190ak572",
+  "via": "ror"
+ },
+ "nihon-university": {
+  "qid": "Q1326230",
+  "ror": "05jk51a88",
+  "via": "ror"
+ },
+ "north-central-college": {
+  "qid": "Q7054728",
+  "ror": "02ehan050",
+  "via": "ror"
+ },
+ "northeastern-university": {
+  "qid": "Q37548",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "norwegian-school-of-economics-and-business-administration-nhh": {
+  "qid": "Q520458",
+  "ror": "04v53s997",
+  "via": "ror"
+ },
+ "oklahoma-state-university": {
+  "qid": "Q749718",
+  "ror": "01g9vbr38",
+  "via": "ror"
+ },
+ "old-dominion-university": {
+  "qid": "Q1474100",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "oregon-state-university": {
+  "qid": "Q861888",
+  "ror": "00ysfqy60",
+  "via": "ror"
+ },
+ "paris-school-of-business": {
+  "qid": "Q3578449",
+  "ror": "01y414495",
+  "via": "ror"
+ },
+ "peking-university": {
+  "qid": "Q16952",
+  "ror": "02v51f717",
+  "via": "ror"
+ },
+ "pforzheim-university": {
+  "qid": "Q884358",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "public-university-of-navarre": {
+  "qid": "Q3179598",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "purdue-university": {
+  "qid": "Q217741",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "queen-mary-university-of-london": {
+  "qid": "Q195668",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "radboud-university": {
+  "qid": "Q632004",
+  "ror": "016xsfp80",
+  "via": "ror"
+ },
+ "randolph-macon-college": {
+  "qid": "Q7291901",
+  "ror": "03zstcc67",
+  "via": "ror"
+ },
+ "rikkyo-university": {
+  "qid": "Q1143235",
+  "ror": "00x194q47",
+  "via": "ror"
+ },
+ "ritsumeikan-asia-pacific-university": {
+  "qid": "Q1133142",
+  "ror": "03ynn1n59",
+  "via": "ror"
+ },
+ "ritsumeikan-university": {
+  "qid": "Q1152190",
+  "ror": "0197nmd03",
+  "via": "ror"
+ },
+ "rwth-aachen-university": {
+  "qid": "Q273263",
+  "ror": "04xfq0f34",
+  "via": "ror"
+ },
+ "saint-petersburg-state-university": {
+  "qid": "Q27621",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "sgh-warsaw-school-of-economics": {
+  "qid": "Q1394594",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "simon-fraser-university": {
+  "qid": "Q201603",
+  "ror": "0213rcc28",
+  "via": "ror"
+ },
+ "simon-fraser-university-beedie-school-of-business": {
+  "qid": "Q201603",
+  "ror": "0213rcc28",
+  "via": "ror"
+ },
+ "singapore-management-university": {
+  "qid": "Q950609",
+  "ror": "050qmg959",
+  "via": "ror"
+ },
+ "singapore-university-of-technology-and-design": {
+  "qid": "Q11081251",
+  "ror": "05j6fvn87",
+  "via": "ror"
+ },
+ "soas-university-of-london": {
+  "qid": "Q220144",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "sophia-university": {
+  "qid": "Q1153094",
+  "ror": "01nckkm68",
+  "via": "ror"
+ },
+ "sorbonne-university-faculty-of-letters": {
+  "qid": "Q41497113",
+  "ror": "02en5vm52",
+  "via": "ror"
+ },
+ "sorbonne-university-faculty-of-science-and-engineering": {
+  "qid": "Q41497113",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "stockholm-school-of-economics": {
+  "qid": "Q1061504",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "stony-brook-university": {
+  "qid": "Q969850",
+  "ror": "05qghxh33",
+  "via": "ror"
+ },
+ "study-abroad-foundation-vsp-visiting-student-program": null,
+ "suffolk-university": {
+  "qid": "Q1056123",
+  "ror": "05y50nr98",
+  "via": "ror"
+ },
+ "syracuse-university": {
+  "qid": "Q617433",
+  "ror": "025r5qe02",
+  "via": "ror"
+ },
+ "technical-university-of-munich": {
+  "qid": "Q157808",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "technological-university-dublin-faculty-of-business": {
+  "qid": "Q55619051",
+  "ror": "04t0qbt32",
+  "via": "ror"
+ },
+ "temple-university": {
+  "qid": "Q1420239",
+  "ror": "00kx1jb78",
+  "via": "ror"
+ },
+ "thammasat-university": {
+  "qid": "Q1209733",
+  "ror": "002yp7f20",
+  "via": "ror"
+ },
+ "the-chinese-university-of-hong-kong": {
+  "qid": "Q15570",
+  "ror": "00t33hh48",
+  "via": "ror"
+ },
+ "the-chinese-university-of-hong-kong-shenzhen": {
+  "qid": "Q15934902",
+  "ror": "02d5ks197",
+  "via": "ror"
+ },
+ "the-hague-university-of-applied-sciences": {
+  "qid": "Q2693497",
+  "ror": "021zvq422",
+  "via": "ror"
+ },
+ "the-hong-kong-polytechnic-university": {
+  "qid": "Q1187271",
+  "ror": "0030zas98",
+  "via": "ror"
+ },
+ "the-hong-kong-university-of-science-and-technology": {
+  "qid": "Q1333303",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "the-ohio-state-university": {
+  "qid": "Q309331",
+  "ror": "00rs6vg23",
+  "via": "ror"
+ },
+ "the-university-of-alabama": {
+  "qid": "Q492318",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "the-university-of-british-columbia": {
+  "qid": "Q391028",
+  "ror": "03rmrcq20",
+  "via": "ror"
+ },
+ "the-university-of-edinburgh": {
+  "qid": "Q160302",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "the-university-of-hong-kong": {
+  "qid": "Q15568",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "the-university-of-manchester": {
+  "qid": "Q230899",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "the-university-of-new-south-wales": {
+  "qid": "Q734764",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "the-university-of-nottingham": {
+  "qid": "Q472316",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "the-university-of-sydney": {
+  "qid": "Q487556",
+  "ror": "0384j8v12",
+  "via": "ror"
+ },
+ "the-university-of-texas-at-arlington": {
+  "qid": "Q1230739",
+  "ror": "019kgqr73",
+  "via": "ror"
+ },
+ "the-university-of-texas-at-austin": {
+  "qid": "Q49213",
+  "ror": "00hj54h04",
+  "via": "ror"
+ },
+ "the-university-of-tokyo": {
+  "qid": "Q7842",
+  "ror": "057zh3y96",
+  "via": "ror"
+ },
+ "tilburg-university": {
+  "qid": "Q595668",
+  "ror": "04b8v1s79",
+  "via": "ror"
+ },
+ "tokyo-university-of-foreign-studies": {
+  "qid": "Q1328372",
+  "ror": "027tyzk91",
+  "via": "ror"
+ },
+ "towson-university": {
+  "qid": "Q1474129",
+  "ror": "044w7a341",
+  "via": "ror"
+ },
+ "trinity-college-dublin": {
+  "qid": "Q258464",
+  "ror": "02tyrky19",
+  "via": "ror"
+ },
+ "tsinghua-university": {
+  "qid": "Q16955",
+  "ror": "03cve4549",
+  "via": "ror"
+ },
+ "tunghai-university": {
+  "qid": "Q707948",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-amherst-college": {
+  "qid": "Q49165",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-barnard-college": {
+  "qid": "Q167733",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-dartmouth-college": {
+  "qid": "Q49116",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-frankfurt-goethe-university-faculty-of-linguistics-cultures-and-arts": null,
+ "uic-exclusive-leiden-university": {
+  "qid": "Q156598",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-swinburne-university-of-technology": {
+  "qid": "Q787234",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-the-university-of-hong-kong-faculty-of-arts": {
+  "qid": "Q15568",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-university-of-geneva": {
+  "qid": "Q503473",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-utrecht-university": {
+  "qid": "Q221653",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-waseda-university": {
+  "qid": "Q274486",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uic-exclusive-wellesley-college": {
+  "qid": "Q49205",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "universidad-carlos-iii-de-madrid": {
+  "qid": "Q1247135",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "universidad-de-monterrey": {
+  "qid": "Q286744",
+  "ror": "02arnxw97",
+  "via": "ror"
+ },
+ "universidad-de-navarra": {
+  "qid": "Q926068",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "universite-bordeaux-montaigne": {
+  "qid": "Q13342",
+  "ror": "03pbgwk21",
+  "via": "ror"
+ },
+ "universite-de-bordeaux": {
+  "qid": "Q13344",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "universite-paris-1-pantheon-sorbonne": {
+  "qid": "Q999763",
+  "ror": "002t25c44",
+  "via": "ror"
+ },
+ "universite-sorbonne-nouvelle-paris-3": {
+  "qid": "Q571293",
+  "ror": "03z6jp965",
+  "via": "ror"
+ },
+ "universiti-malaya": {
+  "qid": "Q1142924",
+  "ror": "00rzspn62",
+  "via": "ror"
+ },
+ "university-at-albany-state-university-of-new-york": {
+  "qid": "Q1140241",
+  "ror": "01q1z8k08",
+  "via": "ror"
+ },
+ "university-college-maastricht": {
+  "qid": null,
+  "ror": "03qvrwv32",
+  "via": "ror"
+ },
+ "university-of-aberdeen": {
+  "qid": "Q270532",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-alberta": {
+  "qid": "Q640694",
+  "ror": "0160cpw27",
+  "via": "ror"
+ },
+ "university-of-amsterdam": {
+  "qid": "Q214341",
+  "ror": "04dkp9463",
+  "via": "ror"
+ },
+ "university-of-auckland": {
+  "qid": "Q492467",
+  "ror": "03b94tp07",
+  "via": "ror"
+ },
+ "university-of-basel": {
+  "qid": "Q372608",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-bath": {
+  "qid": "Q1422458",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-birmingham": {
+  "qid": "Q223429",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-bologna": {
+  "qid": "Q131262",
+  "ror": "01111rn36",
+  "via": "ror"
+ },
+ "university-of-bristol": {
+  "qid": "Q459506",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-calgary": {
+  "qid": "Q1067471",
+  "ror": "03yjb2x39",
+  "via": "ror"
+ },
+ "university-of-california": {
+  "qid": "Q184478",
+  "ror": "00pjdza24",
+  "via": "ror"
+ },
+ "university-of-chicago": {
+  "qid": "Q131252",
+  "ror": "024mw5h28",
+  "via": "ror"
+ },
+ "university-of-connecticut": {
+  "qid": "Q49206",
+  "ror": "02der9h97",
+  "via": "ror"
+ },
+ "university-of-copenhagen": {
+  "qid": "Q186285",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-eastern-finland": {
+  "qid": "Q2093139",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-erfurt": {
+  "qid": "Q702524",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-exeter": {
+  "qid": "Q1414861",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-florida": {
+  "qid": "Q501758",
+  "ror": "02y3ad647",
+  "via": "ror"
+ },
+ "university-of-geneva": {
+  "qid": "Q503473",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-georgia": {
+  "qid": "Q761534",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-glasgow": {
+  "qid": "Q192775",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-gothenburg": {
+  "qid": "Q371522",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-groningen": {
+  "qid": "Q850730",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-hamburg": {
+  "qid": "Q156725",
+  "ror": "00g30e956",
+  "via": "ror"
+ },
+ "university-of-hawaii-at-manoa": {
+  "qid": "Q2000129",
+  "ror": "01wspgy28",
+  "via": "ror"
+ },
+ "university-of-helsinki": {
+  "qid": "Q28695",
+  "ror": "040af2s02",
+  "via": "ror"
+ },
+ "university-of-hertfordshire": {
+  "qid": "Q1745633",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-illinois-at-urbana-champaign": {
+  "qid": "Q457281",
+  "ror": "047426m28",
+  "via": "ror"
+ },
+ "university-of-jyvaskyla": {
+  "qid": "Q578326",
+  "ror": "05n3dz165",
+  "via": "ror"
+ },
+ "university-of-lausanne": {
+  "qid": "Q658975",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-leeds": {
+  "qid": "Q503424",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-liverpool": {
+  "qid": "Q499510",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-manitoba": {
+  "qid": "Q1191833",
+  "ror": "02gfys938",
+  "via": "ror"
+ },
+ "university-of-manitoba-asper-school-of-business": {
+  "qid": "Q1191833",
+  "ror": "02gfys938",
+  "via": "ror"
+ },
+ "university-of-maryland": {
+  "qid": "Q503415",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-massachusetts-amherst": {
+  "qid": "Q15142",
+  "ror": "0072zz521",
+  "via": "ror"
+ },
+ "university-of-miami": {
+  "qid": "Q738258",
+  "ror": "02dgjyy92",
+  "via": "ror"
+ },
+ "university-of-michigan": {
+  "qid": "Q230492",
+  "ror": "00jmfr291",
+  "via": "ror"
+ },
+ "university-of-montreal": {
+  "qid": "Q392189",
+  "ror": "0161xgx34",
+  "via": "ror"
+ },
+ "university-of-north-carolina-at-chapel-hill": {
+  "qid": "Q192334",
+  "ror": "0130frc33",
+  "via": "ror"
+ },
+ "university-of-north-carolina-at-greensboro": {
+  "qid": "Q1321380",
+  "ror": "04fnxsj42",
+  "via": "ror"
+ },
+ "university-of-notre-dame": {
+  "qid": "Q178848",
+  "ror": "00mkhxb43",
+  "via": "ror"
+ },
+ "university-of-oregon": {
+  "qid": "Q766145",
+  "ror": "0293rh119",
+  "via": "ror"
+ },
+ "university-of-oslo": {
+  "qid": "Q486156",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-otago": {
+  "qid": "Q1201513",
+  "ror": "01jmxt844",
+  "via": "ror"
+ },
+ "university-of-padua": {
+  "qid": "Q193510",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-pennsylvania-arts-and-sciences-engineering-and-applied-science": {
+  "qid": "Q49117",
+  "ror": "00b30xv10",
+  "via": "ror"
+ },
+ "university-of-pennsylvania-wharton-school-of-business": {
+  "qid": "Q49117",
+  "ror": "00b30xv10",
+  "via": "ror"
+ },
+ "university-of-pittsburgh": {
+  "qid": "Q235034",
+  "ror": "01an3r305",
+  "via": "ror"
+ },
+ "university-of-queensland": {
+  "qid": "Q866012",
+  "ror": "00rqy9422",
+  "via": "ror"
+ },
+ "university-of-richmond": {
+  "qid": "Q1115878",
+  "ror": "03y71xh61",
+  "via": "ror"
+ },
+ "university-of-rochester": {
+  "qid": "Q149990",
+  "ror": "022kthw22",
+  "via": "ror"
+ },
+ "university-of-sheffield": {
+  "qid": "Q823917",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-south-florida": {
+  "qid": "Q500606",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-the-ryukyus": {
+  "qid": "Q1195900",
+  "ror": "02z1n9q24",
+  "via": "ror"
+ },
+ "university-of-toronto-mississauga-campus": {
+  "qid": "Q180865",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-toronto-scarborough-campus": {
+  "qid": "Q180865",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-toronto-st-george-campus-downtown": {
+  "qid": "Q180865",
+  "ror": "03dbr7087",
+  "via": "ror"
+ },
+ "university-of-tubingen": {
+  "qid": "Q153978",
+  "ror": "03a1kwz48",
+  "via": "ror"
+ },
+ "university-of-utah": {
+  "qid": "Q168515",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-victoria": {
+  "qid": "Q1458113",
+  "ror": "04s5mat29",
+  "via": "ror"
+ },
+ "university-of-vienna": {
+  "qid": "Q165980",
+  "ror": "03prydq77",
+  "via": "ror"
+ },
+ "university-of-waikato": {
+  "qid": "Q606140",
+  "ror": "013fsnh78",
+  "via": "ror"
+ },
+ "university-of-washington": {
+  "qid": "Q219563",
+  "ror": "00cvxb145",
+  "via": "ror"
+ },
+ "university-of-waterloo": {
+  "qid": "Q1049470",
+  "ror": "01aff2v68",
+  "via": "ror"
+ },
+ "university-of-western-australia": {
+  "qid": "Q1517021",
+  "ror": "047272k79",
+  "via": "ror"
+ },
+ "university-of-wisconsin-madison": {
+  "qid": "Q838330",
+  "ror": "01y2jtd41",
+  "via": "ror"
+ },
+ "university-of-york": {
+  "qid": "Q967165",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "university-of-zurich": {
+  "qid": "Q206702",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "uppsala-university": {
+  "qid": "Q185246",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "vienna-university-of-economics-and-business": {
+  "qid": "Q278044",
+  "ror": "03yn8s215",
+  "via": "ror"
+ },
+ "vinuniversity": {
+  "qid": "Q86012411",
+  "ror": "052dmdr17",
+  "via": "ror"
+ },
+ "vrije-university-amsterdam": {
+  "qid": "Q1065414",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "waseda-university": {
+  "qid": "Q274486",
+  "ror": "00ntfnx83",
+  "via": "ror"
+ },
+ "washington-and-jefferson-college": {
+  "qid": "Q7971641",
+  "ror": "05k3dc376",
+  "via": "ror"
+ },
+ "washington-college": null,
+ "washington-university-in-st-louis": {
+  "qid": "Q777403",
+  "ror": "01yc7t268",
+  "via": "ror"
+ },
+ "western-university": {
+  "qid": "Q1144262",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "western-washington-university": {
+  "qid": "Q284777",
+  "ror": "05wn7r715",
+  "via": "ror"
+ },
+ "william-and-mary": {
+  "qid": "Q875637",
+  "ror": "03hsf0573",
+  "via": "ror"
+ },
+ "yokohama-national-university": {
+  "qid": "Q1192619",
+  "ror": "03zyp6p76",
+  "via": "ror"
+ },
+ "york-university": {
+  "qid": "Q849751",
+  "ror": null,
+  "via": "wikidata"
+ },
+ "zhejiang-normal-university": {
+  "qid": "Q11148738",
+  "ror": "01vevwk45",
+  "via": "ror"
+ },
+ "zhejiang-university": {
+  "qid": "Q197543",
+  "ror": "00a2xv884",
+  "via": "ror"
+ }
+}

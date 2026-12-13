@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+semesterscore/cache/
+graphify-out/cost.json
+*.pyc
+.DS_Store
+fixtures/
